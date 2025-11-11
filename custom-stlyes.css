@@ -1,0 +1,22 @@
+/* Test - Pink background */
+   body {
+     background-color: pink !important;
+   }
+   
+   /* Table headers */
+   thead th {
+     background-color: #2c3e50 !important;
+     color: white !important;
+     font-weight: bold !important;
+   }
+   
+   /* Alternate row colors */
+   tbody tr:nth-child(even) {
+     background-color: #f5f5f5 !important;
+   }
+   
+   /* Table cells */
+   td, th {
+     padding: 10px !important;
+     border: 1px solid #ddd !important;
+   }
